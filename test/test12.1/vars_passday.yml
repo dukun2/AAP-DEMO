@@ -1,0 +1,7 @@
+Userinfo:
+  - username: ansible
+    maxdays: 90
+    mindays: 7
+  - username: stark 
+    maxdays: 90
+    mindays: 0

@@ -1,0 +1,6 @@
+---
+# handlers file for myrole.chrony
+- name: Restart chrony 
+  ansible.builtin.service:
+    name: "{{ 'chrony' if ansible_facts.distribution == 'Ubuntu' else service_name }}"
+    state: restarted

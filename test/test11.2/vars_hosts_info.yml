@@ -1,0 +1,13 @@
+---
+tnodes:
+  - hostname: tnode1
+    fqdn: tnode1.com
+    net_ip: 192.168.100.5
+  
+  - hostname: tnode2
+    fqdn: tnode2.com
+    net_ip: 192.168.100.6
+
+  - hostname: tnode3
+    fqdn: tnode3.com
+    net_ip: 192.168.100.7

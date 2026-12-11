@@ -1,0 +1,5 @@
+---
+- hosts: tnodes
+  roles:
+    - role: myrole.chrony
+      ntp_server: 0.kr.pool.ntp.org

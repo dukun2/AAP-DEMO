@@ -1,0 +1,15 @@
+---
+- hosts: tnodes
+  vars_files: vars_hosts_info.yml
+
+  tasks:
+    - name: hostname Setting
+      ansible.builtin.hostname:
+        name: "{{ inventory_hostname }}"
+
+    - name: IP and Hostname
+      ansible.builtin.lineinfile:
+        path: /etc/hosts
+        line: "{{ item.net_ip }} {{ item.hostname }} {{ item.fqdn }}"
+        regexp:  "^{{ item.net_ip }}"
+      loop: "{{ tnodes }}"
